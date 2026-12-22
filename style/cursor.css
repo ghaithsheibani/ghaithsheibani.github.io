@@ -1,0 +1,41 @@
+@import url("./root.css");
+
+#cursor {
+  /* position: fixed; */
+  position: relative;
+  display: block;
+  z-index: 2;
+  width: 25px;
+  height: 25px;
+  border-top: 5px solid var(--main-color);
+  border-left: 5px solid var(--main-color);
+  transform-origin: top;
+  transform: rotate(15deg);
+  pointer-events: none;
+  /* filter: drop-shadow(0 0 3px var(--main-color)) drop-shadow(0 0 3px var(--main-color)); */
+}
+#cursor::before {
+  display: block;
+  content: "";
+  position: absolute;
+  left: -2.5px;
+  width: 5px;
+  height: 40px;
+  background: var(--main-color);
+  transform-origin: top;
+  transform: rotate(315deg);
+}
+
+.element {
+  position: fixed;
+  color: var(--main-color);
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  font-size: 2rem;
+  width: 10px;
+  height: 10px;
+  transition: 1s;
+  filter: drop-shadow(0 0 5px var(--main-color))
+    drop-shadow(0 0 5px var(--main-color));
+}

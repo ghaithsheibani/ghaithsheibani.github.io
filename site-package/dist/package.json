@@ -1,0 +1,11 @@
+{
+  "name": "ghaith-sheibani-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Ghaith Sheibani's personal software engineering portfolio",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node --check js/portfolio.js && node --check js/projects.js"
+  }
+}

@@ -1,0 +1,49 @@
+@import url("./root.css");
+.slider {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--second-bg-color);
+  z-index: 0;
+}
+.item {
+  position: absolute;
+  z-index: 1;
+  width: 40rem;
+  width: clamp(10rem, 40rem, 35rem);
+  height: 50rem;
+  text-align: justify;
+  background-color: rgba(255, 255, 255, 10%);
+  border-radius: 10px;
+  padding: 20px;
+  transition: 0.5s ease;
+  margin-top: 15rem;
+  font-size: 1.6rem;
+}
+.slider .item:hover,
+.slider .item,
+.activeSlider:hover {
+  transform: scale(1.1);
+}
+#next,
+#prev {
+  position: absolute;
+  margin-top: 30rem;
+  z-index: 100;
+  color: #fff;
+  background-color: transparent;
+  border: none;
+  font-size: xxx-large;
+  font-weight: bold;
+  left: 5%;
+}
+#next {
+  left: unset;
+  right: 5%;
+}
+#next:hover,
+#prev:hover {
+  color: var(--main-color);
+}

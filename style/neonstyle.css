@@ -1,0 +1,25 @@
+@import url("./root.css");
+
+.neon {
+  padding: 0.5rem 2rem;
+  border: 0.3rem solid var(--main-color);
+  border-radius: 2rem;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px var(--main-color);
+    text-shadow: 0 0 5px var(--main-color);
+  }
+  to {
+    box-shadow: 0 0 20px var(--main-color);
+    text-shadow: 0 0 10px var(--main-color);
+  }
+}
+@media (max-width: 320px) {
+  .neon {
+    display: block;
+    width: 80vw;
+    text-align: center;
+  }
+}
